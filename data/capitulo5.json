@@ -1,0 +1,42 @@
+{
+    "capitulo": 5,
+    "titulo": "Métodos condicionales 2",
+    "ejercicios": [
+        {
+            "id": 1,
+            "problems": [
+                {
+                    "label": "",
+                    "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo5/C05_Ej01_a.jpg"] }]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "groups": [
+                {
+                    "label": "Grupo 1",
+                    "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo5/C05_Ej02_ab_sub1.jpg"] }] }]
+                },
+                {
+                    "label": "Grupo 2",
+                    "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo5/C05_Ej02_ab_sub2.jpg"] }] }]
+                },
+                {
+                    "label": "Grupo 3",
+                    "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo5/C05_Ej02_ab_sub3.jpg"] }] }]
+                }
+            ],
+            "problems": [
+                {
+                    "label": "c",
+                    "variants": [
+                        { "id": 0, "label": "Variante 1", "images": ["capturas/capitulo5/C05_Ej02_c_Var01_Sub01.jpg"] },
+                        { "id": 1, "label": "Variante 2", "images": ["capturas/capitulo5/C05_Ej02_c_Var01_Sub02.jpg"] },
+                        { "id": 2, "label": "Variante 3", "images": ["capturas/capitulo5/C05_Ej02_c_Var01_Sub03.jpg"] }
+                    ]
+                }
+            ]
+        }
+    ]
+}

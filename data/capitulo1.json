@@ -1,0 +1,81 @@
+{
+    "capitulo": 1,
+    "titulo": "Introducción",
+    "ejercicios": [
+        {
+            "id": 1,
+            "problems": [
+                {
+                    "label": "a",
+                    "variants": [
+                        { "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej01_a_Var01_Sub01.jpg"] },
+                        { "id": 1, "label": "Variante 2", "images": ["capturas/capitulo1/C01_Ej01_a_Var01_Sub02.jpg"] }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "problems": [
+                {
+                    "label": "a",
+                    "variants": [
+                        { "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej02_a_Var01_Sub01.jpg"] },
+                        { "id": 1, "label": "Variante 2", "images": ["capturas/capitulo1/C01_Ej02_a_Var01_Sub02.jpg"] }
+                    ]
+                },
+                {
+                    "label": "b",
+                    "variants": [
+                        { "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej02_b_Var01_Sub01.jpg"] },
+                        { "id": 1, "label": "Variante 2", "images": ["capturas/capitulo1/C01_Ej02_b_Var01_Sub02.jpg"] }
+                    ]
+                },
+                {
+                    "label": "c",
+                    "variants": [
+                        { "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej02_c_Var01_Sub01.jpg"] },
+                        { "id": 1, "label": "Variante 2", "images": ["capturas/capitulo1/C01_Ej02_c_Var01_Sub02.jpg"] }
+                    ]
+                },
+                {
+                    "label": "d",
+                    "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej02_d_Var01.jpg"] }]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "problems": [
+                {
+                    "label": "",
+                    "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej03_abc.jpg"] }]
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "groups": [
+                { "label": "Grupo 1", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var01_sub01.jpg"] }] }] },
+                { "label": "Grupo 2", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var02_sub01.jpg"] }] }] },
+                { "label": "Grupo 3", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var03_sub01.jpg"] }] }] },
+                { "label": "Grupo 4", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var04_sub01.jpg"] }] }] },
+                { "label": "Grupo 5", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var05_sub01.jpg"] }] }] },
+                { "label": "Grupo 6", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var06_sub01.jpg"] }] }] },
+                { "label": "Grupo 7", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var07_sub01.jpg"] }] }] },
+                { "label": "Grupo 8", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var08_sub01.jpg"] }] }] },
+                { "label": "Grupo 9", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej04_a_Var09_sub01.jpg"] }] }] }
+            ]
+        },
+        {
+            "id": 5,
+            "groups": [
+                { "label": "Grupo 1", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej05_ab_Sub01.jpg"] }] }] },
+                { "label": "Grupo 2", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej05_ab_Sub02.jpg"] }] }] },
+                { "label": "Grupo 3", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej05_ab_Sub03.jpg"] }] }] },
+                { "label": "Grupo 4", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej05_ab_Sub04.jpg"] }] }] },
+                { "label": "Grupo 5", "problems": [{ "label": "", "variants": [{ "id": 0, "label": "Variante 1", "images": ["capturas/capitulo1/C01_Ej05_ab_Sub05.jpg"] }] }] }
+            ]
+        }
+    ]
+}
